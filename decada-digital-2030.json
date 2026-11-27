@@ -1,15 +1,36 @@
 {
     "namedataset": "data",
     "data": {
-        "labels": [
-            "Competencias digitales básicas (% personas)<br> · Obj. 2030: 80 · faltan 17,5 pers.",
+       "labels": [
+            [
+                "Competencias digitales básicas (% personas)",
+                "Obj. 2030: 80 · faltan 17,5 pers."
+            ],
             "Especialistas TIC (% del empleo)",
-            "Internet de muy alta capacidad (% hogares) · Obj. 2030: 100",
-            "Cobertura 5G (% población) · Obj. 2030: 100",
-            "Pymes con intensidad digital básica (%) · Obj. 2030: 90",
-            "Servicios públicos ciudadanía (0-100) · Obj. 2030: 100",
-            "Servicios públicos empresas (0-100) · Obj. 2030: 100",
-            "Historia clínica electrónica (0-100) · Obj. 2030: 100"
+            [
+                "Internet de muy alta capacidad (% hogares)",
+                "Obj. 2030: 100"
+            ],
+            [
+                "Cobertura 5G (% población)",
+                "Obj. 2030: 100"
+            ],
+            [
+                "Pymes con intensidad digital básica (%)",
+                "Obj. 2030: 90"
+            ],
+            [
+                "Servicios públicos ciudadanía (0-100)",
+                "Obj. 2030: 100"
+            ],
+            [
+                "Servicios públicos empresas (0-100)",
+                "Obj. 2030: 100"
+            ],
+            [
+                "Historia clínica electrónica (0-100)",
+                "Obj. 2030: 100"
+            ]
         ],
         "datasets": [
             {
