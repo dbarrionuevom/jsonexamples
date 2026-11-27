@@ -89,13 +89,7 @@
     },
     "options": {
         "responsive": true,
-        "maintainAspectRatio": false,
-        "scales": {
-            "y": {
-                "ticks": {
-                    "autoSkip": false
-                }
-            }
-        }
+        "maintainAspectRatio": true,
+        "aspectRatio": 1.28
     }
 }
