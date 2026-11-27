@@ -25,7 +25,9 @@
                     88.29
                 ],
                 "backgroundColor": "#198754",
-                "borderWidth": 0
+                "borderWidth": 0,
+                "categoryPercentage": 0.6,
+                "barPercentage": 0.85
             },
             {
                 "label": "España",
@@ -40,7 +42,9 @@
                     88.29
                 ],
                 "backgroundColor": "#007078",
-                "borderWidth": 0
+                "borderWidth": 0,
+                "categoryPercentage": 0.6,
+                "barPercentage": 0.85
             },
             {
                 "label": "UE-27",
@@ -55,13 +59,16 @@
                     82.7
                 ],
                 "backgroundColor": "#2e2925",
-                "borderWidth": 0
+                "borderWidth": 0,
+                "categoryPercentage": 0.6,
+                "barPercentage": 0.85
             }
         ]
     },
     "options": {
         "indexAxis": "y",
         "responsive": true,
+        "aspectRatio": 1.5,
         "scales": {
             "x": {
                 "min": 0,
