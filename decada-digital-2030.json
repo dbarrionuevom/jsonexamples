@@ -2,21 +2,22 @@
     "namedataset": "data",
     "data": {
         "labels": [
-            "Competencias digitales básicas (% personas) · Obj. 2030: 80",
-            "",
+            "Competencias digitales al menos básicas (% personas)",
+            "HABILIDADES DIGITALES · Objetivo 2030: 80 · faltan 17,5 p.",
             "Especialistas TIC (% del empleo)",
-            "",
-            "Internet de muy alta capacidad (% hogares) · Obj. 2030: 100",
-            "",
-            "Cobertura 5G (% población) · Obj. 2030: 100",
-            "",
-            "Pymes con intensidad digital básica (%) · Obj. 2030: 90",
-            "",
-            "Servicios públicos ciudadanía (0-100) · Obj. 2030: 100",
-            "",
-            "Servicios públicos empresas (0-100) · Obj. 2030: 100",
-            "",
-            "Historia clínica electrónica (0-100) · Obj. 2030: 100"
+            "HABILIDADES DIGITALES",
+            "Cobertura internet muy alta capacidad (% hogares)",
+            "INFRAESTRUCTURAS DIGITALES · Obj. 2030: 100 · faltan 4,7 p.",
+            "Cobertura 5G (% población)",
+            "INFRAESTRUCTURAS DIGITALES · Obj. 2030: 100 · faltan 3,7 p.",
+            "Pymes con al menos nivel básico intensidad digital (%)",
+            "TRANSF. DIGITAL EMPRESAS · Obj. 2030: 90 · faltan 15,6 p.",
+            "Servicios públicos digitales ciudadanía (0-100)",
+            "SERVICIOS PÚBLICOS · Obj. 2030: 100 · faltan 11,0 p.",
+            "Servicios públicos digitales empresas (0-100)",
+            "SERVICIOS PÚBLICOS · Obj. 2030: 100 · faltan 14,9 p.",
+            "Acceso a la historia clínica electrónica (0-100)",
+            "SERVICIOS PÚBLICOS · Obj. 2030: 100 · faltan 11,7 p."
         ],
         "datasets": [
             {
@@ -36,7 +37,8 @@
                     null,
                     85.11,
                     null,
-                    88.29
+                    88.29,
+                    null
                 ],
                 "backgroundColor": "#198754",
                 "borderWidth": 0,
@@ -60,7 +62,8 @@
                     null,
                     85.11,
                     null,
-                    88.29
+                    88.29,
+                    null
                 ],
                 "backgroundColor": "#007078",
                 "borderWidth": 0,
@@ -84,7 +87,8 @@
                     null,
                     86.23,
                     null,
-                    82.7
+                    82.7,
+                    null
                 ],
                 "backgroundColor": "#2e2925",
                 "borderWidth": 0,
