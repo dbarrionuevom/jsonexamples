@@ -1,0 +1,141 @@
+
+{
+    "namedataset": "data",
+    "data": {
+        "datasets": [
+            {
+                "label": "Número de subvenciones por organismo",
+                "tree": [
+                
+                    {
+                        "name": "Agricultura, Pesca, Agua y Desarrollo Rural",
+                        "Procedimientos": 15
+                    },
+                
+                    {
+                        "name": "Cultura y Deporte",
+                        "Procedimientos": 18
+                    },
+                
+                    {
+                        "name": "Desarrollo Educativo y Formación Profesional",
+                        "Procedimientos": 9
+                    },
+                
+                    {
+                        "name": "Economía, Hacienda, Fondos Europeos y Diálogo Social",
+                        "Procedimientos": 24
+                    },
+                
+                    {
+                        "name": "Empleo, Empresa y Trabajo Autónomo",
+                        "Procedimientos": 10
+                    },
+                
+                    {
+                        "name": "Fomento, Articulación del Territorio y Vivienda",
+                        "Procedimientos": 5
+                    },
+                
+                    {
+                        "name": "Inclusión Social, Juventud, Familias e Igualdad",
+                        "Procedimientos": 10
+                    },
+                
+                    {
+                        "name": "Industria, Energía y Minas",
+                        "Procedimientos": 17
+                    },
+                
+                    {
+                        "name": "Justicia, Administración Local y Función Pública",
+                        "Procedimientos": 8
+                    },
+                
+                    {
+                        "name": "Sanidad, Presidencia y Emergencias",
+                        "Procedimientos": 7
+                    },
+                
+                    {
+                        "name": "Sostenibilidad y Medio Ambiente",
+                        "Procedimientos": 1
+                    },
+                
+                    {
+                        "name": "Turismo y Andalucía Exterior",
+                        "Procedimientos": 7
+                    },
+                
+                    {
+                        "name": "Universidad, Investigación e Innovación",
+                        "Procedimientos": 8
+                    }
+                
+                ],
+                "key": "Procedimientos",
+                "spacing": 1,
+                "borderWidth": 0,
+                "borderColor": "cian",
+                "backgroundColor": [
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970",
+                    
+                    "#3d9970"
+                    
+                ],
+                "hoverBackgroundColor": "rgba(190, 190, 190)",
+                "labels": {
+                    "align": "left",
+                    "position": "top",                    
+                    "display": true,
+                    "color": "white",
+                    "font": [
+                        {
+                            "size": 12,
+                            "weight": "bold"
+                        },
+                        {
+                            "size": 12
+                        }
+                    ],
+                    "overflow": "cut",
+                    "template": "[ctx.raw._data.name, ctx.raw.v + ` procedimientos`]"
+                }
+            }
+        ]
+    },
+    "options": {
+        "plugins": {
+            "title": {
+                "display": true,
+                "text": "Número de subvenciones por organismo"
+            },
+            "legend": {
+                "display": false
+            }
+        }
+    }
+}
