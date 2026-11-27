@@ -1,0 +1,82 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Competencias digitales al menos básicas (% personas)",
+            "Especialistas TIC (% del empleo)",
+            "Cobertura de internet de muy alta capacidad (% hogares)",
+            "Cobertura 5G (% población)",
+            "Pymes con al menos un nivel básico de intensidad digital (%)",
+            "Servicios públicos digitales para la ciudadanía (0-100)",
+            "Servicios públicos digitales para empresas (0-100)",
+            "Acceso a la historia clínica electrónica (0-100)"
+        ],
+        "datasets": [
+            {
+                "label": "Andalucía",
+                "data": [
+                    62.5,
+                    3.6,
+                    95.28,
+                    96.31,
+                    74.39,
+                    88.96,
+                    85.11,
+                    88.29
+                ],
+                "backgroundColor": "#198754",
+                "borderWidth": 0
+            },
+            {
+                "label": "España",
+                "data": [
+                    66.18,
+                    4.7,
+                    95.01,
+                    95.72,
+                    74.15,
+                    88.75,
+                    85.11,
+                    88.29
+                ],
+                "backgroundColor": "#007078",
+                "borderWidth": 0
+            },
+            {
+                "label": "UE-27",
+                "data": [
+                    55.56,
+                    5.0,
+                    82.49,
+                    94.35,
+                    72.91,
+                    82.32,
+                    86.23,
+                    82.7
+                ],
+                "backgroundColor": "#2e2925",
+                "borderWidth": 0
+            }
+        ]
+    },
+    "options": {
+        "indexAxis": "y",
+        "responsive": true,
+        "scales": {
+            "x": {
+                "min": 0,
+                "max": 100
+            }
+        },
+        "plugins": {
+            "title": {
+                "display": true,
+                "text": "Andalucía ante los objetivos de la Década Digital 2030"
+            },
+            "legend": {
+                "display": true,
+                "position": "bottom"
+            }
+        }
+    }
+}
