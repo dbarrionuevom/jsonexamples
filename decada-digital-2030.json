@@ -2,21 +2,21 @@
     "namedataset": "data",
     "data": {
         "labels": [
-            "Competencias digitales al menos básicas (% personas) — HABILIDADES DIGITALES · Objetivo 2030: 80 · faltan 17,5 p.",
+            "Competencias digitales básicas (% personas) · Obj. 2030: 80",
             "",
-            "Especialistas TIC (% del empleo) — HABILIDADES DIGITALES",
+            "Especialistas TIC (% del empleo)",
             "",
-            "Cobertura de internet de muy alta capacidad (% hogares) — INFRAESTRUCTURAS DIGITALES · Objetivo 2030: 100 · faltan 4,7 p.",
+            "Internet de muy alta capacidad (% hogares) · Obj. 2030: 100",
             "",
-            "Cobertura 5G (% población) — INFRAESTRUCTURAS DIGITALES · Objetivo 2030: 100 · faltan 3,7 p.",
+            "Cobertura 5G (% población) · Obj. 2030: 100",
             "",
-            "Pymes con al menos un nivel básico de intensidad digital (%) — TRANSFORMACIÓN DIGITAL DE LAS EMPRESAS · Objetivo 2030: 90 · faltan 15,6 p.",
+            "Pymes con intensidad digital básica (%) · Obj. 2030: 90",
             "",
-            "Servicios públicos digitales para la ciudadanía (0-100) — SERVICIOS PÚBLICOS DIGITALES · Objetivo 2030: 100 · faltan 11,0 p.",
+            "Servicios públicos ciudadanía (0-100) · Obj. 2030: 100",
             "",
-            "Servicios públicos digitales para empresas (0-100) — SERVICIOS PÚBLICOS DIGITALES · Objetivo 2030: 100 · faltan 14,9 p.",
+            "Servicios públicos empresas (0-100) · Obj. 2030: 100",
             "",
-            "Acceso a la historia clínica electrónica (0-100) — SERVICIOS PÚBLICOS DIGITALES · Objetivo 2030: 100 · faltan 11,7 p."
+            "Historia clínica electrónica (0-100) · Obj. 2030: 100"
         ],
         "datasets": [
             {
