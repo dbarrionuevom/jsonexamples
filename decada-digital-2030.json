@@ -89,7 +89,6 @@
     },
     "options": {
         "responsive": true,
-        "maintainAspectRatio": true,
-        "aspectRatio": 1.28
+        "maintainAspectRatio": false
     }
 }
