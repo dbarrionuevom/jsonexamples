@@ -1,35 +1,45 @@
 {
     "namedataset": "data",
     "data": {
-       "labels": [
+        "labels": [
             [
-                "Competencias digitales básicas (% personas)",
-                "Obj. 2030: 80 · faltan 17,5 pers."
+                "Competencias digitales al menos básicas (% personas)",
+                "Habilidades digitales",
+                "Objetivo 2030: 80 · faltan 17,5 p."
             ],
-            "Especialistas TIC (% del empleo)",
             [
-                "Internet de muy alta capacidad (% hogares)",
-                "Obj. 2030: 100"
+                "Especialistas TIC (% del empleo)",
+                "Habilidades digitales"
+            ],
+            [
+                "Cobertura de internet de muy alta capacidad (% hogares)",
+                "Infraestructuras digitales",
+                "Objetivo 2030: 100 · faltan 4,7 p."
             ],
             [
                 "Cobertura 5G (% población)",
-                "Obj. 2030: 100"
+                "Infraestructuras digitales",
+                "Objetivo 2030: 100 · faltan 3,7 p."
             ],
             [
-                "Pymes con intensidad digital básica (%)",
-                "Obj. 2030: 90"
+                "Pymes con al menos un nivel básico de intensidad digital (%)",
+                "Transformación digital de las empresas",
+                "Objetivo 2030: 90 · faltan 15,6 p."
             ],
             [
-                "Servicios públicos ciudadanía (0-100)",
-                "Obj. 2030: 100"
+                "Servicios públicos digitales para la ciudadanía (0-100)",
+                "Servicios públicos digitales",
+                "Objetivo 2030: 100 · faltan 11,0 p."
             ],
             [
-                "Servicios públicos empresas (0-100)",
-                "Obj. 2030: 100"
+                "Servicios públicos digitales para empresas (0-100)",
+                "Servicios públicos digitales",
+                "Objetivo 2030: 100 · faltan 14,9 p."
             ],
             [
-                "Historia clínica electrónica (0-100)",
-                "Obj. 2030: 100"
+                "Acceso a la historia clínica electrónica (0-100)",
+                "Servicios públicos digitales",
+                "Objetivo 2030: 100 · faltan 11,7 p."
             ]
         ],
         "datasets": [
@@ -45,7 +55,6 @@
                     85.11,
                     88.29
                 ],
-                "color": "#198754",
                 "maxBarThickness": 5
             },
             {
@@ -60,7 +69,6 @@
                     85.11,
                     88.29
                 ],
-                "color": "#007078",
                 "maxBarThickness": 5
             },
             {
@@ -75,7 +83,6 @@
                     86.23,
                     82.7
                 ],
-                "color": "#2e2925",
                 "maxBarThickness": 5
             }
         ]
