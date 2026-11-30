@@ -1,0 +1,35 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Mujeres sobre el total de especialistas TIC",
+            "Empresas con mujeres especialistas TIC",
+            "Empresas que emplean especialistas TIC",
+            "Especialistas TIC sobre el personal"
+        ],
+        "datasets": [
+            {
+                "label": "Andalucía",
+                "data": [
+                    19.97,
+                    36.62,
+                    12.01,
+                    2.78
+                ]
+            },
+            {
+                "label": "España",
+                "data": [
+                    23.99,
+                    38.7,
+                    16.8,
+                    4.42
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

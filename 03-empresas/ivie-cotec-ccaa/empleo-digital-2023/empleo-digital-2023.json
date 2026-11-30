@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "País Vasco",
+            "España",
+            "C. F. de Navarra",
+            "Aragón",
+            "P. de Asturias",
+            "La Rioja",
+            "C. Valenciana",
+            "Galicia",
+            "Illes Balears",
+            "Cantabria",
+            "Andalucía",
+            "Castilla y León",
+            "Extremadura",
+            "Castilla-La Mancha",
+            "R. de Murcia",
+            "Canarias",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Empleo digital, 2023 (% de ocupados)",
+                "data": [
+                    27.3,
+                    21.0,
+                    20.9,
+                    19.4,
+                    17.9,
+                    17.6,
+                    17.6,
+                    17.5,
+                    17.3,
+                    17.2,
+                    16.8,
+                    16.8,
+                    16.5,
+                    16.4,
+                    15.5,
+                    15.2,
+                    15.0,
+                    14.5,
+                    14.3
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

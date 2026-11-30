@@ -1,0 +1,94 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            [
+                "Competencias digitales al menos básicas (% personas)",
+                "Habilidades digitales",
+                "Objetivo 2030: 80 · faltan 17,5 p."
+            ],
+            [
+                "Especialistas TIC (% del empleo)",
+                "Habilidades digitales"
+            ],
+            [
+                "Cobertura de internet de muy alta capacidad (% hogares)",
+                "Infraestructuras digitales",
+                "Objetivo 2030: 100 · faltan 4,7 p."
+            ],
+            [
+                "Cobertura 5G (% población)",
+                "Infraestructuras digitales",
+                "Objetivo 2030: 100 · faltan 3,7 p."
+            ],
+            [
+                "Pymes con al menos un nivel básico de intensidad digital (%)",
+                "Transformación digital de las empresas",
+                "Objetivo 2030: 90 · faltan 15,6 p."
+            ],
+            [
+                "Servicios públicos digitales para la ciudadanía (0-100)",
+                "Servicios públicos digitales",
+                "Objetivo 2030: 100 · faltan 11,0 p."
+            ],
+            [
+                "Servicios públicos digitales para empresas (0-100)",
+                "Servicios públicos digitales",
+                "Objetivo 2030: 100 · faltan 14,9 p."
+            ],
+            [
+                "Acceso a la historia clínica electrónica (0-100)",
+                "Servicios públicos digitales",
+                "Objetivo 2030: 100 · faltan 11,7 p."
+            ]
+        ],
+        "datasets": [
+            {
+                "label": "Andalucía",
+                "data": [
+                    62.5,
+                    3.6,
+                    95.28,
+                    96.31,
+                    74.39,
+                    88.96,
+                    85.11,
+                    88.29
+                ],
+                "maxBarThickness": 5
+            },
+            {
+                "label": "España",
+                "data": [
+                    66.18,
+                    4.7,
+                    95.01,
+                    95.72,
+                    74.15,
+                    88.75,
+                    85.11,
+                    88.29
+                ],
+                "maxBarThickness": 5
+            },
+            {
+                "label": "UE-27",
+                "data": [
+                    55.56,
+                    5.0,
+                    82.49,
+                    94.35,
+                    72.91,
+                    82.32,
+                    86.23,
+                    82.7
+                ],
+                "maxBarThickness": 5
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

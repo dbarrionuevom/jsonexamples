@@ -1,0 +1,40 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Uso de internet",
+            "Habilidades de los usuarios de internet",
+            "Habilidades especializadas y empleo"
+        ],
+        "datasets": [
+            {
+                "label": "Andalucía",
+                "data": [
+                    77.5,
+                    63.9,
+                    42.4
+                ]
+            },
+            {
+                "label": "España",
+                "data": [
+                    80.8,
+                    67.2,
+                    48.2
+                ]
+            },
+            {
+                "label": "UE-27",
+                "data": [
+                    67.5,
+                    54.7,
+                    46.6
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "La Rioja",
+            "Cantabria",
+            "Extremadura",
+            "País Vasco",
+            "Andalucía",
+            "C. de Madrid",
+            "Illes Balears",
+            "C. Valenciana",
+            "Canarias",
+            "C. F. de Navarra",
+            "España",
+            "Aragón",
+            "Castilla y León",
+            "Galicia",
+            "Cataluña",
+            "Castilla-La Mancha",
+            "R. de Murcia",
+            "P. de Asturias",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Avance tras la pandemia 2020-2023 (p.p.)",
+                "data": [
+                    1.6,
+                    1.5,
+                    1.4,
+                    1.3,
+                    1.3,
+                    1.1,
+                    1.0,
+                    1.0,
+                    0.9,
+                    0.9,
+                    0.8,
+                    0.8,
+                    0.6,
+                    0.5,
+                    0.5,
+                    0.4,
+                    0.2,
+                    0.1,
+                    -0.3
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

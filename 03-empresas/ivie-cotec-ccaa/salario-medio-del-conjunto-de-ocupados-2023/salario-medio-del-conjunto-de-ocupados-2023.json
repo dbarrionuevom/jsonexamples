@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "País Vasco",
+            "Cataluña",
+            "C. F. de Navarra",
+            "Ceuta y Melilla",
+            "España",
+            "Illes Balears",
+            "Cantabria",
+            "P. de Asturias",
+            "Aragón",
+            "La Rioja",
+            "Galicia",
+            "C. Valenciana",
+            "Canarias",
+            "Castilla y León",
+            "Castilla-La Mancha",
+            "Andalucía",
+            "R. de Murcia",
+            "Extremadura"
+        ],
+        "datasets": [
+            {
+                "label": "Salario medio del conjunto de ocupados, 2023 (€)",
+                "data": [
+                    44996,
+                    44304,
+                    41810,
+                    41651,
+                    41349,
+                    39104,
+                    38747,
+                    37817,
+                    37581,
+                    37263,
+                    37198,
+                    36871,
+                    36508,
+                    36065,
+                    35776,
+                    35182,
+                    34836,
+                    33889,
+                    33455
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

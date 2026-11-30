@@ -1,0 +1,54 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "Andalucía",
+            "C. Valenciana",
+            "País Vasco",
+            "Galicia",
+            "Castilla y León",
+            "Canarias",
+            "Castilla-La Mancha",
+            "Aragón",
+            "Illes Balears",
+            "R. de Murcia",
+            "P. de Asturias",
+            "C. F. de Navarra",
+            "Extremadura",
+            "Cantabria",
+            "La Rioja",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Cuota en el VAB digital de España (%)",
+                "data": [
+                    28.3,
+                    20.6,
+                    10.9,
+                    8.0,
+                    6.2,
+                    4.6,
+                    3.6,
+                    2.8,
+                    2.4,
+                    2.4,
+                    2.2,
+                    1.9,
+                    1.5,
+                    1.5,
+                    1.2,
+                    0.9,
+                    0.7,
+                    0.2
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

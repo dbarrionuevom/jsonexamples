@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Canarias",
+            "Galicia",
+            "La Rioja",
+            "Castilla-La Mancha",
+            "Ceuta y Melilla",
+            "España",
+            "P. de Asturias",
+            "Andalucía",
+            "Castilla y León",
+            "Extremadura",
+            "Cataluña",
+            "C. de Madrid",
+            "Cantabria",
+            "Aragón",
+            "Illes Balears",
+            "C. Valenciana",
+            "País Vasco",
+            "C. F. de Navarra",
+            "R. de Murcia"
+        ],
+        "datasets": [
+            {
+                "label": "Prima salarial de los especialistas (salario medio = 100)",
+                "data": [
+                    157.2,
+                    149.2,
+                    147.8,
+                    146.7,
+                    143.7,
+                    142.8,
+                    141.1,
+                    141.0,
+                    138.9,
+                    138.5,
+                    138.1,
+                    137.6,
+                    136.9,
+                    134.1,
+                    132.9,
+                    132.8,
+                    132.3,
+                    130.0,
+                    128.3
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

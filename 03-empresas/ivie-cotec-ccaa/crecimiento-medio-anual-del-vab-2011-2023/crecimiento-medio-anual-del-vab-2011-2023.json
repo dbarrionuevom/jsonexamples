@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "R. de Murcia",
+            "Illes Balears",
+            "Cataluña",
+            "C. Valenciana",
+            "España",
+            "C. F. de Navarra",
+            "País Vasco",
+            "Galicia",
+            "Andalucía",
+            "Ceuta y Melilla",
+            "Canarias",
+            "Aragón",
+            "Cantabria",
+            "Castilla-La Mancha",
+            "La Rioja",
+            "Extremadura",
+            "Castilla y León",
+            "P. de Asturias"
+        ],
+        "datasets": [
+            {
+                "label": "Crecimiento medio anual del VAB 2011-2023 (%)",
+                "data": [
+                    1.62,
+                    1.38,
+                    1.31,
+                    1.13,
+                    1.08,
+                    1.08,
+                    1.02,
+                    0.97,
+                    0.93,
+                    0.82,
+                    0.76,
+                    0.74,
+                    0.71,
+                    0.67,
+                    0.55,
+                    0.48,
+                    0.47,
+                    0.3,
+                    0.01
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Han usado el ordenador",
+            "Han usado internet",
+            "Disponen de móvil"
+        ],
+        "datasets": [
+            {
+                "label": "Niñas",
+                "data": [
+                    97.9,
+                    95.4,
+                    75.1
+                ]
+            },
+            {
+                "label": "Niños",
+                "data": [
+                    97.7,
+                    97.3,
+                    69.5
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

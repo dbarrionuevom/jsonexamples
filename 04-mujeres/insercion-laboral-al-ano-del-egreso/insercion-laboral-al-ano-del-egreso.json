@@ -1,0 +1,29 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Universidad",
+            "Formación profesional"
+        ],
+        "datasets": [
+            {
+                "label": "Mujeres",
+                "data": [
+                    80.4,
+                    53.5
+                ]
+            },
+            {
+                "label": "Hombres",
+                "data": [
+                    81.1,
+                    45.9
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

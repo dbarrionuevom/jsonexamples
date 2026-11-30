@@ -1,0 +1,58 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "C. Valenciana",
+            "Andalucía",
+            "España",
+            "Galicia",
+            "P. de Asturias",
+            "Extremadura",
+            "País Vasco",
+            "Castilla-La Mancha",
+            "R. de Murcia",
+            "Castilla y León",
+            "Canarias",
+            "Cantabria",
+            "La Rioja",
+            "C. F. de Navarra",
+            "Aragón",
+            "Illes Balears",
+            "Melilla",
+            "Ceuta"
+        ],
+        "datasets": [
+            {
+                "label": "Avance 2015-2025 (p.p.)",
+                "data": [
+                    1.38,
+                    1.12,
+                    0.98,
+                    0.92,
+                    0.92,
+                    0.9,
+                    0.83,
+                    0.76,
+                    0.72,
+                    0.71,
+                    0.71,
+                    0.59,
+                    0.51,
+                    0.47,
+                    0.35,
+                    0.24,
+                    0.23,
+                    0.13,
+                    0.05,
+                    -0.08
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

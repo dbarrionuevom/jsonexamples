@@ -1,0 +1,54 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "La Rioja",
+            "Castilla y León",
+            "C. de Madrid",
+            "Cataluña",
+            "Extremadura",
+            "País Vasco",
+            "España",
+            "Andalucía",
+            "Canarias",
+            "C. Valenciana",
+            "Galicia",
+            "Castilla-La Mancha",
+            "Cantabria",
+            "Aragón",
+            "C. F. de Navarra",
+            "Illes Balears",
+            "Ceuta y Melilla",
+            "R. de Murcia"
+        ],
+        "datasets": [
+            {
+                "label": "Peso de lo digital en el crecimiento (% del crecimiento)",
+                "data": [
+                    79.2,
+                    60.0,
+                    45.1,
+                    38.9,
+                    36.2,
+                    36.1,
+                    36.1,
+                    35.4,
+                    35.1,
+                    34.3,
+                    30.1,
+                    29.1,
+                    26.9,
+                    26.8,
+                    26.5,
+                    26.0,
+                    18.4,
+                    15.9
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

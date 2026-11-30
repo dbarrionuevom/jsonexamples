@@ -1,0 +1,54 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "País Vasco",
+            "La Rioja",
+            "Ceuta y Melilla",
+            "C. F. de Navarra",
+            "Cantabria",
+            "P. de Asturias",
+            "Aragón",
+            "Illes Balears",
+            "Extremadura",
+            "Galicia",
+            "R. de Murcia",
+            "Castilla y León",
+            "Castilla-La Mancha",
+            "Canarias",
+            "C. Valenciana",
+            "Andalucía"
+        ],
+        "datasets": [
+            {
+                "label": "Cuota de empleo digital menos cuota de empleo total (p.p.)",
+                "data": [
+                    7.2,
+                    1.4,
+                    0.4,
+                    -0.1,
+                    -0.1,
+                    -0.1,
+                    -0.2,
+                    -0.2,
+                    -0.3,
+                    -0.3,
+                    -0.4,
+                    -0.6,
+                    -0.7,
+                    -0.7,
+                    -0.8,
+                    -1.1,
+                    -1.1,
+                    -2.3
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

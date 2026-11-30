@@ -1,0 +1,54 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "Andalucía",
+            "C. Valenciana",
+            "País Vasco",
+            "Galicia",
+            "Castilla y León",
+            "Canarias",
+            "Castilla-La Mancha",
+            "Aragón",
+            "R. de Murcia",
+            "Illes Balears",
+            "P. de Asturias",
+            "Extremadura",
+            "C. F. de Navarra",
+            "Cantabria",
+            "La Rioja",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Cuota en los especialistas digitales de España (%)",
+                "data": [
+                    31.2,
+                    19.3,
+                    11.6,
+                    8.4,
+                    5.5,
+                    4.3,
+                    3.5,
+                    2.4,
+                    2.3,
+                    2.2,
+                    1.9,
+                    1.8,
+                    1.6,
+                    1.2,
+                    1.2,
+                    0.8,
+                    0.6,
+                    0.1
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

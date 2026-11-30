@@ -1,0 +1,58 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Melilla",
+            "Ceuta",
+            "C. de Madrid",
+            "Canarias",
+            "Cataluña",
+            "Illes Balears",
+            "España",
+            "P. de Asturias",
+            "Extremadura",
+            "Galicia",
+            "Andalucía",
+            "Castilla-La Mancha",
+            "C. Valenciana",
+            "Aragón",
+            "R. de Murcia",
+            "C. F. de Navarra",
+            "Castilla y León",
+            "País Vasco",
+            "Cantabria",
+            "La Rioja"
+        ],
+        "datasets": [
+            {
+                "label": "Mujeres en el empleo tecnológico, 2025 (%)",
+                "data": [
+                    38.9,
+                    38.3,
+                    35.9,
+                    35.5,
+                    35.0,
+                    33.0,
+                    32.7,
+                    32.1,
+                    30.9,
+                    30.3,
+                    30.0,
+                    30.0,
+                    29.9,
+                    29.8,
+                    29.3,
+                    28.8,
+                    28.4,
+                    27.9,
+                    27.3,
+                    27.3
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

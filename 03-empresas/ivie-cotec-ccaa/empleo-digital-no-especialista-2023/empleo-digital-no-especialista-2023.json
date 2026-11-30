@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Ceuta y Melilla",
+            "Cataluña",
+            "País Vasco",
+            "C. F. de Navarra",
+            "C. de Madrid",
+            "Cantabria",
+            "Illes Balears",
+            "Aragón",
+            "España",
+            "P. de Asturias",
+            "La Rioja",
+            "Castilla y León",
+            "Castilla-La Mancha",
+            "Extremadura",
+            "Galicia",
+            "R. de Murcia",
+            "Canarias",
+            "C. Valenciana",
+            "Andalucía"
+        ],
+        "datasets": [
+            {
+                "label": "Empleo digital no especialista, 2023 (% de ocupados)",
+                "data": [
+                    11.0,
+                    10.3,
+                    10.1,
+                    9.9,
+                    9.8,
+                    9.8,
+                    9.7,
+                    9.6,
+                    9.5,
+                    9.3,
+                    9.3,
+                    9.3,
+                    9.3,
+                    9.2,
+                    9.1,
+                    9.0,
+                    9.0,
+                    8.9,
+                    8.9
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

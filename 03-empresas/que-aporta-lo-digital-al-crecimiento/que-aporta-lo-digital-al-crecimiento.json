@@ -1,0 +1,38 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Trabajo digital",
+            "Capital digital",
+            "Trabajo no digital",
+            "Capital no digital",
+            "Productividad (PTF)"
+        ],
+        "datasets": [
+            {
+                "label": "Andalucía",
+                "data": [
+                    0.23,
+                    0.06,
+                    0.36,
+                    0.2,
+                    -0.03
+                ]
+            },
+            {
+                "label": "España",
+                "data": [
+                    0.24,
+                    0.15,
+                    0.33,
+                    0.3,
+                    0.06
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

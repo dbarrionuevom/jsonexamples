@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "País Vasco",
+            "Andalucía",
+            "C. de Madrid",
+            "La Rioja",
+            "Cataluña",
+            "Galicia",
+            "España",
+            "Illes Balears",
+            "Extremadura",
+            "C. Valenciana",
+            "P. de Asturias",
+            "Cantabria",
+            "R. de Murcia",
+            "Castilla y León",
+            "C. F. de Navarra",
+            "Castilla-La Mancha",
+            "Aragón",
+            "Canarias",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Avance del empleo digital 2011-2023 (p.p.)",
+                "data": [
+                    2.4,
+                    2.2,
+                    2.2,
+                    2.1,
+                    1.9,
+                    1.9,
+                    1.9,
+                    1.8,
+                    1.7,
+                    1.6,
+                    1.5,
+                    1.5,
+                    1.5,
+                    1.2,
+                    1.1,
+                    1.0,
+                    0.9,
+                    0.9,
+                    0.3
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

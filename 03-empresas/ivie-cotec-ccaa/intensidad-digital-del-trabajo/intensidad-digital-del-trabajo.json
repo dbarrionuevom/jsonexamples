@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "País Vasco",
+            "España",
+            "La Rioja",
+            "Galicia",
+            "P. de Asturias",
+            "Aragón",
+            "C. F. de Navarra",
+            "C. Valenciana",
+            "Andalucía",
+            "Cantabria",
+            "Castilla y León",
+            "Illes Balears",
+            "Castilla-La Mancha",
+            "Extremadura",
+            "Canarias",
+            "R. de Murcia",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Intensidad digital del trabajo (% de la RT)",
+                "data": [
+                    33.0,
+                    24.4,
+                    23.9,
+                    23.2,
+                    21.0,
+                    20.8,
+                    20.6,
+                    20.0,
+                    19.9,
+                    19.6,
+                    19.2,
+                    19.0,
+                    18.9,
+                    18.9,
+                    17.7,
+                    17.6,
+                    17.3,
+                    16.5,
+                    15.5
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

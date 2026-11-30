@@ -1,0 +1,29 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "2022",
+            "2024"
+        ],
+        "datasets": [
+            {
+                "label": "España",
+                "data": [
+                    67.52,
+                    74.15
+                ]
+            },
+            {
+                "label": "UE-27",
+                "data": [
+                    69.0,
+                    72.91
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

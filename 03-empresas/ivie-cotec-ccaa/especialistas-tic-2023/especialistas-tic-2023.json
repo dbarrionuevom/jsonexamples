@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "País Vasco",
+            "Cataluña",
+            "España",
+            "C. Valenciana",
+            "P. de Asturias",
+            "La Rioja",
+            "Galicia",
+            "C. F. de Navarra",
+            "Aragón",
+            "Andalucía",
+            "Illes Balears",
+            "Castilla y León",
+            "Cantabria",
+            "Extremadura",
+            "R. de Murcia",
+            "Castilla-La Mancha",
+            "Canarias",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Especialistas TIC, 2023 (% de ocupados)",
+                "data": [
+                    17.5,
+                    10.8,
+                    10.7,
+                    9.9,
+                    8.4,
+                    8.3,
+                    8.2,
+                    8.1,
+                    8.0,
+                    8.0,
+                    7.6,
+                    7.1,
+                    7.1,
+                    7.0,
+                    6.3,
+                    6.0,
+                    5.9,
+                    5.5,
+                    3.3
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Usar mensajería instantánea",
+            "Telefonear a través de internet",
+            "Recibir o enviar correo electrónico",
+            "Buscar información sobre temas de salud",
+            "Participar en redes sociales",
+            "Leer noticias, periódicos",
+            "Banca electrónica"
+        ],
+        "datasets": [
+            {
+                "label": "Mujeres",
+                "data": [
+                    99.1,
+                    83.6,
+                    81.8,
+                    78.5,
+                    76.9,
+                    70.0,
+                    69.3
+                ]
+            },
+            {
+                "label": "Hombres",
+                "data": [
+                    97.6,
+                    80.8,
+                    85.5,
+                    63.8,
+                    70.0,
+                    75.5,
+                    76.6
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

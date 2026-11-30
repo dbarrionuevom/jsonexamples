@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Ceuta y Melilla",
+            "País Vasco",
+            "Cataluña",
+            "Canarias",
+            "España",
+            "Galicia",
+            "La Rioja",
+            "C. F. de Navarra",
+            "P. de Asturias",
+            "Cantabria",
+            "Castilla-La Mancha",
+            "Illes Balears",
+            "Aragón",
+            "Castilla y León",
+            "Andalucía",
+            "C. Valenciana",
+            "Extremadura",
+            "R. de Murcia"
+        ],
+        "datasets": [
+            {
+                "label": "Salario medio de los especialistas digitales, 2023 (€)",
+                "data": [
+                    61927,
+                    59416,
+                    58610,
+                    57752,
+                    56687,
+                    55859,
+                    54995,
+                    54965,
+                    54151,
+                    53020,
+                    51774,
+                    51607,
+                    51508,
+                    49968,
+                    49676,
+                    49105,
+                    48469,
+                    46348,
+                    43489
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

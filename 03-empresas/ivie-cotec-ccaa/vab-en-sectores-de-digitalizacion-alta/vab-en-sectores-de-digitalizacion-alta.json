@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "País Vasco",
+            "C. F. de Navarra",
+            "España",
+            "Aragón",
+            "C. Valenciana",
+            "Cantabria",
+            "Galicia",
+            "La Rioja",
+            "Castilla y León",
+            "P. de Asturias",
+            "R. de Murcia",
+            "Andalucía",
+            "Castilla-La Mancha",
+            "Illes Balears",
+            "Canarias",
+            "Extremadura",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "VAB en sectores de digitalización alta (% del VAB)",
+                "data": [
+                    35.6,
+                    27.8,
+                    24.8,
+                    24.3,
+                    23.7,
+                    22.1,
+                    21.2,
+                    19.9,
+                    19.1,
+                    18.8,
+                    17.8,
+                    17.5,
+                    16.9,
+                    16.3,
+                    16.1,
+                    15.7,
+                    14.1,
+                    12.4,
+                    8.7
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

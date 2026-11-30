@@ -1,0 +1,58 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "C. F. de Navarra",
+            "País Vasco",
+            "Cataluña",
+            "Aragón",
+            "España",
+            "Galicia",
+            "C. Valenciana",
+            "Castilla y León",
+            "Cantabria",
+            "P. de Asturias",
+            "Castilla-La Mancha",
+            "Andalucía",
+            "R. de Murcia",
+            "La Rioja",
+            "Illes Balears",
+            "Extremadura",
+            "Canarias",
+            "Melilla",
+            "Ceuta"
+        ],
+        "datasets": [
+            {
+                "label": "Peso del empleo tecnológico, 2025 (%)",
+                "data": [
+                    10.6,
+                    10.0,
+                    9.8,
+                    9.1,
+                    8.3,
+                    6.9,
+                    5.9,
+                    5.8,
+                    5.7,
+                    5.6,
+                    5.2,
+                    4.3,
+                    4.2,
+                    4.0,
+                    4.0,
+                    2.7,
+                    2.6,
+                    2.2,
+                    1.2,
+                    1.0
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

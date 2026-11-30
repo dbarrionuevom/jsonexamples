@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "País Vasco",
+            "España",
+            "La Rioja",
+            "C. F. de Navarra",
+            "Galicia",
+            "C. Valenciana",
+            "Andalucía",
+            "P. de Asturias",
+            "Aragón",
+            "Illes Balears",
+            "Cantabria",
+            "Castilla y León",
+            "Canarias",
+            "Extremadura",
+            "R. de Murcia",
+            "Castilla-La Mancha",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Intensidad digital del VAB, 2023 (% del VAB)",
+                "data": [
+                    30.3,
+                    22.8,
+                    22.1,
+                    21.0,
+                    19.9,
+                    19.1,
+                    18.6,
+                    18.0,
+                    17.2,
+                    17.0,
+                    17.0,
+                    16.8,
+                    16.5,
+                    16.1,
+                    15.7,
+                    15.2,
+                    15.0,
+                    14.7,
+                    14.5
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

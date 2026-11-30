@@ -1,0 +1,44 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+        ],
+        "datasets": [
+            {
+                "label": "Andalucía",
+                "data": [
+                    51.67,
+                    56.19,
+                    58.69,
+                    59.22
+                ]
+            },
+            {
+                "label": "España",
+                "data": [
+                    56.25,
+                    60.83,
+                    61.56,
+                    62.63
+                ]
+            },
+            {
+                "label": "UE-27",
+                "data": [
+                    50.62,
+                    54.3,
+                    56.19,
+                    57.65
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

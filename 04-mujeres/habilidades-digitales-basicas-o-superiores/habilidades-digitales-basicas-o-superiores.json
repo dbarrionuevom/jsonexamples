@@ -1,0 +1,40 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "2021",
+            "2023",
+            "2025"
+        ],
+        "datasets": [
+            {
+                "label": "España mujeres",
+                "data": [
+                    62.66,
+                    65.87,
+                    64.92
+                ]
+            },
+            {
+                "label": "España hombres",
+                "data": [
+                    65.7,
+                    66.49,
+                    68.11
+                ]
+            },
+            {
+                "label": "UE-27 mujeres",
+                "data": [
+                    52.26,
+                    54.45,
+                    59.04
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

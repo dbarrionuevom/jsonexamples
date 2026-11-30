@@ -1,0 +1,32 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Obtener información de páginas web de la Administración",
+            "Descargar formularios oficiales",
+            "Enviar formularios cumplimentados"
+        ],
+        "datasets": [
+            {
+                "label": "Mujeres",
+                "data": [
+                    52.3,
+                    42.3,
+                    54.3
+                ]
+            },
+            {
+                "label": "Hombres",
+                "data": [
+                    61.8,
+                    46.3,
+                    56.4
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

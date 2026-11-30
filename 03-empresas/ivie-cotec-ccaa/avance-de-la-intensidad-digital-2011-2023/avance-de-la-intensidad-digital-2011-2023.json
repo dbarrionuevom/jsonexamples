@@ -1,0 +1,56 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "C. de Madrid",
+            "Cataluña",
+            "País Vasco",
+            "La Rioja",
+            "España",
+            "C. Valenciana",
+            "Galicia",
+            "Andalucía",
+            "Illes Balears",
+            "Canarias",
+            "C. F. de Navarra",
+            "Cantabria",
+            "Castilla y León",
+            "P. de Asturias",
+            "Castilla-La Mancha",
+            "Extremadura",
+            "Aragón",
+            "R. de Murcia",
+            "Ceuta y Melilla"
+        ],
+        "datasets": [
+            {
+                "label": "Avance de la intensidad digital 2011-2023 (p.p.)",
+                "data": [
+                    6.8,
+                    5.4,
+                    5.3,
+                    5.0,
+                    4.7,
+                    4.5,
+                    4.2,
+                    4.0,
+                    3.6,
+                    3.1,
+                    3.1,
+                    3.0,
+                    2.8,
+                    2.6,
+                    2.3,
+                    2.2,
+                    2.1,
+                    2.0,
+                    0.9
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}

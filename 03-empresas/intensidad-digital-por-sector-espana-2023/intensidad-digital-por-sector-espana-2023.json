@@ -1,0 +1,60 @@
+{
+    "namedataset": "data",
+    "data": {
+        "labels": [
+            "Información y comunicaciones",
+            "Act. profesionales",
+            "Maquinaria, equipo y material eléctrico y electrónico",
+            "Coquerías y refino de petróleo; química; prod. farmacéuticos",
+            "Fabr. material de transporte",
+            "Act. financieras y de seguros",
+            "Ind. textil, confección, cuero y calzado",
+            "Ind. manufactureras diversas",
+            "Fabr. prod. caucho y plásticos y otros prod. m.n.m",
+            "AA. PP. y defensa; educación; sanidad",
+            "Ind. madera y corcho; papel y artes gráficas",
+            "Metalurgia y fabr. prod. metálicos",
+            "Transporte y almacenamiento",
+            "Ind. alimentación, bebidas y tabaco",
+            "Energía",
+            "Comercio y reparación",
+            "Otros servicios",
+            "Construcción",
+            "Hostelería",
+            "Agricultura y pesca",
+            "Act. inmobiliarias"
+        ],
+        "datasets": [
+            {
+                "label": "Intensidad digital (% del VAB)",
+                "data": [
+                    73.7,
+                    40.4,
+                    40.3,
+                    38.2,
+                    37.9,
+                    32.1,
+                    31.5,
+                    25.8,
+                    21.7,
+                    21.0,
+                    20.5,
+                    18.1,
+                    16.9,
+                    16.1,
+                    16.0,
+                    15.8,
+                    14.3,
+                    11.9,
+                    6.5,
+                    3.5,
+                    2.6
+                ]
+            }
+        ]
+    },
+    "options": {
+        "responsive": true,
+        "maintainAspectRatio": false
+    }
+}
