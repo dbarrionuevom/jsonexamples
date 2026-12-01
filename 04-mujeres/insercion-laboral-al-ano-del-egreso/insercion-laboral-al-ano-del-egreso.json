@@ -11,14 +11,18 @@
                 "data": [
                     80.4,
                     53.5
-                ]
+                ],
+                "backgroundColor": "#D23552",
+                "borderColor": "#D23552"
             },
             {
                 "label": "Hombres",
                 "data": [
                     81.1,
                     45.9
-                ]
+                ],
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             }
         ]
     },

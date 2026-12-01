@@ -13,7 +13,9 @@
                     77.5,
                     63.9,
                     42.4
-                ]
+                ],
+                "backgroundColor": "#087021",
+                "borderColor": "#087021"
             },
             {
                 "label": "España",
@@ -21,7 +23,9 @@
                     80.8,
                     67.2,
                     48.2
-                ]
+                ],
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             },
             {
                 "label": "UE-27",
@@ -29,7 +33,9 @@
                     67.5,
                     54.7,
                     46.6
-                ]
+                ],
+                "backgroundColor": "#E58522",
+                "borderColor": "#E58522"
             }
         ]
     },

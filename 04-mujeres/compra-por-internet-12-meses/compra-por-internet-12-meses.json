@@ -19,7 +19,9 @@
                     69.05,
                     69.55,
                     70.48
-                ]
+                ],
+                "backgroundColor": "#D23552",
+                "borderColor": "#D23552"
             },
             {
                 "label": "España hombres",
@@ -30,7 +32,9 @@
                     68.71,
                     68.32,
                     71.07
-                ]
+                ],
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             },
             {
                 "label": "UE-27 mujeres",
@@ -41,7 +45,9 @@
                     69.31,
                     71.62,
                     73.23
-                ]
+                ],
+                "backgroundColor": "#E58522",
+                "borderColor": "#E58522"
             }
         ]
     },

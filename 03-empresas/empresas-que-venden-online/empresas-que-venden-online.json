@@ -39,7 +39,9 @@
                     33.62,
                     32.22,
                     28.62
-                ]
+                ],
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             },
             {
                 "label": "UE-27",
@@ -60,7 +62,9 @@
                     22.91,
                     23.83,
                     23.59
-                ]
+                ],
+                "backgroundColor": "#E58522",
+                "borderColor": "#E58522"
             }
         ]
     },

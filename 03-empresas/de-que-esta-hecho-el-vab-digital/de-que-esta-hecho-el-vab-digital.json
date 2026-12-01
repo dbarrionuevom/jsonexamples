@@ -19,7 +19,9 @@
                     3.4,
                     5.7,
                     6.6
-                ]
+                ],
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             },
             {
                 "label": "Trabajo de especialistas TIC",
@@ -30,7 +32,9 @@
                     7.3,
                     8.5,
                     8.8
-                ]
+                ],
+                "backgroundColor": "#087021",
+                "borderColor": "#087021"
             },
             {
                 "label": "Trabajo digital de no especialistas",
@@ -41,7 +45,9 @@
                     5.7,
                     5.9,
                     5.6
-                ]
+                ],
+                "backgroundColor": "#E58522",
+                "borderColor": "#E58522"
             }
         ]
     },

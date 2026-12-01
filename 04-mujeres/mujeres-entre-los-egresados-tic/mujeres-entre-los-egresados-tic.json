@@ -27,7 +27,9 @@
                     15.3,
                     16.4,
                     16.5
-                ]
+                ],
+                "backgroundColor": "#087021",
+                "borderColor": "#087021"
             },
             {
                 "label": "Formación profesional",
@@ -42,7 +44,9 @@
                     9.7,
                     9.7,
                     11.4
-                ]
+                ],
+                "backgroundColor": "#615894",
+                "borderColor": "#615894"
             }
         ]
     },

@@ -55,7 +55,9 @@
                     85.11,
                     88.29
                 ],
-                "maxBarThickness": 5
+                "maxBarThickness": 5,
+                "backgroundColor": "#087021",
+                "borderColor": "#087021"
             },
             {
                 "label": "España",
@@ -69,7 +71,9 @@
                     85.11,
                     88.29
                 ],
-                "maxBarThickness": 5
+                "maxBarThickness": 5,
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             },
             {
                 "label": "UE-27",
@@ -83,7 +87,9 @@
                     86.23,
                     82.7
                 ],
-                "maxBarThickness": 5
+                "maxBarThickness": 5,
+                "backgroundColor": "#E58522",
+                "borderColor": "#E58522"
             }
         ]
     },

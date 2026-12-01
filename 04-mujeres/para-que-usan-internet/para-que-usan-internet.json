@@ -21,7 +21,9 @@
                     76.9,
                     70.0,
                     69.3
-                ]
+                ],
+                "backgroundColor": "#D23552",
+                "borderColor": "#D23552"
             },
             {
                 "label": "Hombres",
@@ -33,7 +35,9 @@
                     70.0,
                     75.5,
                     76.6
-                ]
+                ],
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             }
         ]
     },

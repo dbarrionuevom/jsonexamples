@@ -13,7 +13,9 @@
                     97.9,
                     95.4,
                     75.1
-                ]
+                ],
+                "backgroundColor": "#D23552",
+                "borderColor": "#D23552"
             },
             {
                 "label": "Niños",
@@ -21,7 +23,9 @@
                     97.7,
                     97.3,
                     69.5
-                ]
+                ],
+                "backgroundColor": "#4A80BC",
+                "borderColor": "#4A80BC"
             }
         ]
     },
