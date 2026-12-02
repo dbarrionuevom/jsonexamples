@@ -5,13 +5,12 @@
     : 'https://dbarrionuevom.github.io/jsonexamples/';
 
   const init = () => {
-    const root = document.getElementById('vp-root');
-    if (!root || root.dataset.vpInitialized) return;
-    root.dataset.vpInitialized = '1';
+    const ctlSlot = document.getElementById('vp-ctl-slot');
+    const tblSlot = document.getElementById('vp-table-slot');
+    if (!ctlSlot || !tblSlot || ctlSlot.dataset.vpInitialized) return;
+    ctlSlot.dataset.vpInitialized = '1';
 
-    root.innerHTML = `
-      <h2>VAB digital por provincias</h2>
-      <p class="vp-sub">Valor añadido bruto, VAB digital y aportación de cada sección de actividad al VAB digital de cada provincia, con el puesto de cada provincia por sección y en el total. Elige el año y la provincia.</p>
+    ctlSlot.innerHTML = `
       <div class="vp-ctl">
         <label for="vp-year">Año <select id="vp-year"></select></label>
         <label for="vp-prov">Provincia <select id="vp-prov"></select></label>
@@ -24,23 +23,21 @@
         <span class="vp-toast" id="vp-toast" role="status"></span>
         <button type="button" class="vp-btn" id="vp-copy">Copiar tabla para Excel</button>
       </div>
-      <div id="vp-body"><p class="vp-sub">Cargando datos…</p></div>
-      <p class="vp-note">Elaboración propia de la Agencia Digital de Andalucía a partir de la Contabilidad Provincial Anual del IECA (2023, provisional) y de la intensidad digital por sección de Ivie-Cotec. En todas las secciones, la parte del VAB digital que viene del trabajo (70 %) se reparte entre provincias según la proporción de titulados de cada sección (afiliados por cuenta ajena en los grupos de cotización 1 y 2, IECA-BADEA, consulta 829); el total andaluz de cada sección coincide con Ivie-Cotec. El resultado de Sevilla incluye el efecto de los servicios centrales que se concentran en la provincia (efecto sede). Importes en miles de euros. Es una estimación, no una estadística oficial.</p>
     `;
+    tblSlot.innerHTML = `<p class="vp-sub">Cargando datos…</p>`;
 
     fetch(baseUrl + 'vab-provincial-data.json')
       .then((r) => {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
       })
-      .then((D) => mount(D))
+      .then((D) => mount(D, tblSlot))
       .catch((err) => {
-        const body = document.getElementById('vp-body');
-        if (body) body.innerHTML = `<div class="vp-empty"><b>Error al cargar los datos</b><span>${err.message}</span></div>`;
+        tblSlot.innerHTML = `<div class="vp-empty"><b>Error al cargar los datos</b><span>${err.message}</span></div>`;
       });
   };
 
-  const mount = (D) => {
+  const mount = (D, tblSlot) => {
     const P = ['Almería','Cádiz','Córdoba','Granada','Huelva','Jaén','Málaga','Sevilla'];
     const YEARS = ['2023','2022','2021','2020','2019'];
     const S = { y: '2023', p: 'all', rk: 'dig' };
@@ -96,25 +93,24 @@
       document.querySelectorAll('#vp-rk button').forEach((b) =>
         b.setAttribute('aria-pressed', String(b.dataset.v === S.rk))
       );
-      const secs = D[S.y], body = $('vp-body');
+
+      // Actualiza dinámicamente el año y criterio si existen en el HTML de Drupal
+      const yrEl = $('vp-year-txt');
+      if (yrEl) yrEl.textContent = S.y;
+      const rkEl = $('vp-rk-txt');
+      if (rkEl) rkEl.textContent = S.rk === 'dig' ? 'el VAB digital' : 'la intensidad digital';
+
+      const secs = D[S.y];
       $('vp-copy').hidden = !secs;
       if (!secs) {
-        body.innerHTML = `<div class="vp-empty"><b>Datos de ${S.y} todavía no disponibles</b><span>El VAB digital provincial de ${S.y} se está calculando con el mismo método. Por ahora solo está publicado 2023.</span></div>`;
+        tblSlot.innerHTML = `<div class="vp-empty"><b>Datos de ${S.y} todavía no disponibles</b><span>El VAB digital provincial de ${S.y} se está calculando con el mismo método. Por ahora solo está publicado 2023.</span></div>`;
         return;
       }
+
       const C = calc(secs);
       const ks = S.p === 'all' ? [0, 1, 2, 3, 4, 5, 6, 7] : [+S.p];
-      const order = [0, 1, 2, 3, 4, 5, 6, 7].sort((a, b) => C.tid[b] - C.tid[a]);
-      const tiles =
-        order
-          .map(
-            (k) =>
-              `<div class="vp-tile"><div class="p">${P[k]}<b>${C.rId[k]}º</b></div><div class="v">${pct(C.tid[k])}</div><div class="s">${eur(C.td[k] / 1000)} M€ de VAB digital · ${C.rDig[k]}º en volumen</div></div>`
-          )
-          .join('') +
-        `<div class="vp-tile and"><div class="p">Andalucía</div><div class="v">${pct(C.tid[8])}</div><div class="s">${eur(C.td[8] / 1000)} M€ de VAB digital</div></div>`;
-
       const rkOf = (o, k) => (S.rk === 'dig' ? pk(o.rDig[k], tieDig) : pk(o.rId[k], tieId));
+
       let h =
         `<table id="vp-tbl"><thead><tr><th class="sec" rowspan="2">Sección</th><th class="id0" rowspan="2">Intensidad digital<br>Andalucía</th>` +
         ks.map((k) => `<th class="prov" colspan="5">${P[k]}</th>`).join('') +
@@ -149,10 +145,7 @@
         ks.map((k) => `<td class="g0" colspan="4">${pct(C.tid[k])}</td><td class="rk">${pk(C.rId[k], tieId)}</td>`).join('') +
         `<td class="g0" colspan="3">${pct(C.tid[8])}</td></tr></tbody></table>`;
 
-      body.innerHTML =
-        `<div style="display:grid;gap:16px;min-width:0"><div style="display:grid;gap:8px"><p class="vp-h">Clasificación por intensidad digital provincial, ${S.y}</p><div class="vp-rank">${tiles}</div></div>` +
-        `<div class="vp-ttl"><h3>${S.y}</h3><span>VAB y VAB digital en miles de euros. Aportación: peso de la sección en el VAB digital de la provincia. Puesto entre las 8 provincias según ${S.rk === 'dig' ? 'el VAB digital' : 'la intensidad digital'}.</span></div>` +
-        `<div class="vp-scroll" id="vp-scroll">${h}</div></div>`;
+      tblSlot.innerHTML = `<div class="vp-scroll" id="vp-scroll">${h}</div>`;
 
       const tbl = $('vp-tbl');
       if (tbl) {
@@ -160,7 +153,7 @@
         tbl.style.setProperty('overflow', 'visible', 'important');
         tbl.style.setProperty('width', 'max-content', 'important');
       }
-      const r1 = body.querySelector('thead tr');
+      const r1 = tblSlot.querySelector('thead tr');
       if (r1 && tbl) tbl.style.setProperty('--vp-h1', r1.getBoundingClientRect().height + 'px');
     }
 

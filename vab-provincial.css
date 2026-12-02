@@ -204,7 +204,7 @@
   top: var(--vp-h1, 34px);
   font-weight: 600;
 }
-#vp-root thead th.prov { font-size: 13.5px; }
+#vp-root thead th.prov { font-size: 13.5px; text-align: left !important; padding-left: 14px !important; }
 #vp-root th.sec, #vp-root td.sec {
   position: sticky !important;
   left: 0 !important;
