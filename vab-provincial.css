@@ -19,8 +19,14 @@
   color: var(--vp-ink);
   display: grid;
   gap: 16px;
+  width: 100%;
+  max-width: 100%;
   min-width: 0;
   font-variant-numeric: tabular-nums;
+}
+#vp-root > * {
+  min-width: 0;
+  max-width: 100%;
 }
 #vp-root, #vp-root * { box-sizing: border-box; }
 #vp-root h2 { font-weight: 700; font-size: 26px; line-height: 1.25; margin: 0; }
